@@ -1,3 +1,4 @@
+// Check employee
 function validateEmployee(emp) {
   if (typeof emp.baseSalary !== "number" || emp.baseSalary < 0) return false;
   if (typeof emp.bonus !== "number" || emp.bonus < 0) return false;
@@ -11,6 +12,7 @@ function validateEmployee(emp) {
   return true;
 }
 
+// CalculateSalary
 function calculateSalary(employee) {
   const gross = employee.baseSalary + employee.bonus;
   const taxAmount = (gross * employee.taxPercent) / 100;
@@ -45,6 +47,7 @@ for (let i = 0; i < employees.length; i++) {
   );
 }
 
+// GetAllSalaryReports
 function getAllSalaryReports() {
   const reports = [];
 
